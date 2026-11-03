@@ -1,0 +1,14 @@
+# Code-only repository. Everything is ignored unless whitelisted below, so the
+# FOIA productions, SEC extracts, manuscript drafts and generated outputs that
+# share this folder can never be committed by accident.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/requirements.txt
+!/run.py
+!/src/
+!/viz/
+
+__pycache__/
+*.pyc

@@ -1,0 +1,3 @@
+# The working tree is shared across Windows and macOS (via Dropbox): keep LF
+# everywhere so a Windows checkout never hands the Mac CRLF shell scripts.
+* text=auto eol=lf
